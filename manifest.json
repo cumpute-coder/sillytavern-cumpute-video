@@ -1,0 +1,11 @@
+{
+  "display_name": "Cumpute Video Reactions (736p + Audio)",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "cumpute-coder",
+  "version": "1.0.0",
+  "homePage": "https://github.com/cumpute-coder/sillytavern-cumpute-video"
+}
